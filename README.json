@@ -205,7 +205,7 @@
             "id": 140950399,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:55:22Z",
+            "last_commit": "2026-11-29T12:38:54Z",
             "open_issues": 14,
             "owner": "ar4",
             "repo": "deepwave",
@@ -226,7 +226,7 @@
             "id": 140950399,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T06:55:22Z",
+            "last_commit": "2026-11-29T12:38:54Z",
             "open_issues": 14,
             "owner": "ar4",
             "repo": "deepwave",
@@ -410,10 +410,10 @@
             "language": "Python",
             "license": "EUPL-1.2",
             "last_commit": "2026-11-26T14:59:40Z",
-            "open_issues": 11,
+            "open_issues": 12,
             "owner": "gempy-project",
             "repo": "gempy",
-            "stars": 1390,
+            "stars": 1392,
             "topics": [
               "bayesian",
               "complex-geological-models",
@@ -446,10 +446,10 @@
             "language": "Python",
             "license": "EUPL-1.2",
             "last_commit": "2026-11-26T14:59:40Z",
-            "open_issues": 11,
+            "open_issues": 12,
             "owner": "gempy-project",
             "repo": "gempy",
-            "stars": 1390,
+            "stars": 1392,
             "topics": [
               "bayesian",
               "complex-geological-models",
@@ -605,7 +605,7 @@
             "open_issues": 30,
             "owner": "NSGeophysics",
             "repo": "GPRPy",
-            "stars": 291,
+            "stars": 292,
             "topics": []
           },
           "first_seen": "2026-08-28T17:44:30.820Z"
@@ -626,7 +626,7 @@
             "open_issues": 30,
             "owner": "NSGeophysics",
             "repo": "GPRPy",
-            "stars": 291,
+            "stars": 292,
             "topics": []
           },
           "first_seen": "2026-08-28T17:44:30.820Z"
@@ -754,7 +754,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-14T03:54:37Z",
-            "open_issues": 39,
+            "open_issues": 40,
             "owner": "TGSAI",
             "repo": "mdio-python",
             "stars": 43,
@@ -1253,7 +1253,7 @@
             "open_issues": 14,
             "owner": "iannesbitt",
             "repo": "readgssi",
-            "stars": 88,
+            "stars": 89,
             "topics": [
               "dzt",
               "georadar",
@@ -1284,7 +1284,7 @@
             "open_issues": 14,
             "owner": "iannesbitt",
             "repo": "readgssi",
-            "stars": 88,
+            "stars": 89,
             "topics": [
               "dzt",
               "georadar",
@@ -1451,7 +1451,7 @@
             "open_issues": 1,
             "owner": "emanuelhuber",
             "repo": "RGPR",
-            "stars": 237,
+            "stars": 238,
             "topics": [
               "dsp",
               "geophysics",
@@ -1486,7 +1486,7 @@
             "open_issues": 1,
             "owner": "emanuelhuber",
             "repo": "RGPR",
-            "stars": 237,
+            "stars": 238,
             "topics": [
               "dsp",
               "geophysics",
@@ -1563,7 +1563,7 @@
             "open_issues": 41,
             "owner": "equinor",
             "repo": "segyio",
-            "stars": 588,
+            "stars": 589,
             "topics": [
               "c",
               "fast",
@@ -1592,7 +1592,7 @@
             "open_issues": 41,
             "owner": "equinor",
             "repo": "segyio",
-            "stars": 588,
+            "stars": 589,
             "topics": [
               "c",
               "fast",
@@ -1848,7 +1848,7 @@
             "id": 318542339,
             "language": "Python",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-27T23:43:29Z",
+            "last_commit": "2026-11-29T14:20:41Z",
             "open_issues": 113,
             "owner": "NDF-Poli-USP",
             "repo": "spyro",
@@ -1873,7 +1873,7 @@
             "id": 318542339,
             "language": "Python",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-27T23:43:29Z",
+            "last_commit": "2026-11-29T14:20:41Z",
             "open_issues": 113,
             "owner": "NDF-Poli-USP",
             "repo": "spyro",
@@ -2257,7 +2257,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:35:51.618Z",
+    "last_updated": "2026-11-29T14:37:17.974Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Geophysics is a community-curated resource offering essential tools, datasets, and educational materials for geophysical exploration. It’s designed to empower students, researchers, and professionals to analyze data, model Earth processes, and stay connected with the latest industry trends.",
